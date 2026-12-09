@@ -15,7 +15,7 @@
 <img src="cmd/about.svg" alt="➜ ~ cat about.md" width="100%"/>
 
 <p align="center">
-  <img src="about.svg" alt="about.md: Abdennour Boukhris, Full-Stack Developer. Bonus: AI integration (LangGraph, LangChain agents) and security. Based in Sousse, Tunisia. Engineering Diploma in Computer Science, ISSAT Sousse, 2026. Open to full-stack, frontend and backend developer roles." width="100%"/>
+  <img src="about-me.svg" alt="about.md: Abdennour Boukhris, Full-Stack Developer. Bonus: AI integration (LangGraph, LangChain agents) and security. Based in Sousse, Tunisia. Engineering Diploma in Computer Science, ISSAT Sousse, 2026. Open to full-stack, frontend and backend developer roles." width="100%"/>
 </p>
 
 <img src="cmd/stack.svg" alt="➜ ~ ls ./stack" width="100%"/>
