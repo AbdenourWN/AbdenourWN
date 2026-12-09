@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#ffffff" opacity="0.025"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; }
+    .prompt { fill:#39ff14; font-size:20px; }
+    .cmd { fill:#e6edf3; font-size:20px; }
+    .out { fill:#c9d1d9; font-size:24px; font-weight:700; }
+    .dim { fill:#7d8590; font-size:16px; }
+    .badge { fill:#39ff14; font-size:18px; font-weight:700; letter-spacing:2px; }
+    .cursor { fill:#39ff14; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .pulse { animation: pulse 1.6s ease-in-out infinite; transform-origin: 72px 222px; }
+    @keyframes pulse { 0%,100% { opacity:1; } 50% { opacity:.35; } }
+    @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    .l1 { animation: type .9s steps(8) .4s both; }
+    .o1 { animation: show .01s linear 1.6s both; }
+    .l2 { animation: type .9s steps(14) 2.4s both; }
+    .o2 { animation: show .01s linear 3.6s both; }
+    .l3 { animation: show .01s linear 4s both; }
+  </style>
+
+  <!-- window -->
+  <rect width="1200" height="320" rx="14" fill="#0d1117"/>
+  <rect width="1200" height="320" rx="14" fill="url(#scan)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="14" fill="none" stroke="#30363d"/>
+  <path d="M0 14a14 14 0 0 1 14-14h1172a14 14 0 0 1 14 14v30H0z" fill="#161b22"/>
+  <circle cx="26" cy="22" r="6.5" fill="#ff5f57"/>
+  <circle cx="48" cy="22" r="6.5" fill="#febc2e"/>
+  <circle cx="70" cy="22" r="6.5" fill="#28c840"/>
+  <text x="600" y="27" text-anchor="middle" class="mono dim">abdennour@github: ~</text>
+
+  <!-- line 1 -->
+  <g class="mono l1">
+    <text x="60" y="110"><tspan class="prompt">➜ ~ </tspan><tspan class="cmd">whoami</tspan></text>
+  </g>
+  <!-- output 1 -->
+  <g class="mono o1" filter="url(#glow)">
+    <text x="60" y="148" class="out">Abdennour Boukhris <tspan fill="#7d8590" font-weight="400">//</tspan> <tspan fill="#39ff14">Full-Stack Developer</tspan> · AI integration &amp; security</text>
+  </g>
+  <!-- line 2 -->
+  <g class="mono l2">
+    <text x="60" y="190"><tspan class="prompt">➜ ~ </tspan><tspan class="cmd">cat status.txt</tspan></text>
+  </g>
+  <!-- output 2 -->
+  <g class="mono o2">
+    <circle cx="72" cy="222" r="7" fill="#39ff14" class="pulse"/>
+    <text x="90" y="229" class="badge" filter="url(#glow)">OPEN TO WORK</text>
+    <text x="268" y="229" class="dim" style="font-size:18px">· full-stack, frontend &amp; backend roles</text>
+  </g>
+  <!-- prompt + cursor -->
+  <g class="mono l3">
+    <text x="60" y="276" class="prompt">➜ ~ </text>
+    <rect x="104" y="259" width="12" height="22" class="cursor"/>
+  </g>
+</svg>
