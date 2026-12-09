@@ -12,31 +12,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=680&lines=%24+full-stack+developer;%24+I+build+web+apps+end+to+end;%24+%2B+AI+agents+with+LangGraph;%24+%2B+security+built+in" alt="full-stack developer, I build web apps end to end, plus AI agents and security" />
 </p>
 
-<p><code>➜ ~ cat about.md</code></p>
+<p align="center">
+  <img src="about.svg" alt="about.md: Abdennour Boukhris, Full-Stack Developer. Bonus: AI integration (LangGraph, LangChain agents) and security. Based in Sousse, Tunisia. Engineering Diploma in Computer Science, ISSAT Sousse, 2026. Open to full-stack, frontend and backend developer roles." width="100%"/>
+</p>
 
-```yaml
-name:        Abdennour Boukhris
-role:        Full-Stack Developer
-bonus:       AI integration (LangGraph, LangChain agents) · security
-location:    Sousse, Tunisia
-education:   Engineering Diploma in Computer Science (Software Engineering), ISSAT Sousse, 2026
-experience:
-  - CTT (2026):         AI & Full-Stack Engineer Intern: built a SecOps platform end to end
-  - DunDill (2023-24):  Software Engineering Intern: e-commerce platform + company website
-focus:       web apps end to end, from the database to the UI
-ai_workflow: Claude, Codex & coding agents, while I own architecture, security and code quality
-languages:   English (fluent) · Arabic (native) · French (conversational)
-status:      🟢 open to full-stack, frontend and backend developer roles
-about: >
-  I'm a full-stack developer. I build web apps end to end, from the database
-  to the UI, mostly with Next.js, NestJS and FastAPI.
-  I also know how to bring AI into an app. I've built LangGraph and LangChain
-  agents that analyze security incidents and suggest fixes.
-  My end-of-studies project was a security platform, so I write code with
-  security in mind from the start.
-```
-
-<p><code>➜ ~ ls ./stack</code></p>
+<h3><code>➜ ~ ls ./stack</code></h3>
 
 <table>
 <tr><td><code>languages</code></td><td><img src="https://skillicons.dev/icons?i=py,ts,js,java,cs,bash&theme=dark" alt="Python, TypeScript, JavaScript, Java, C#, Bash"/></td></tr>
@@ -49,7 +29,7 @@ about: >
 <tr><td><code>security</code></td><td><img src="https://img.shields.io/badge/JWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=39ff14" alt="JWT"/> <img src="https://img.shields.io/badge/RBAC-0d1117?style=flat-square" alt="RBAC"/> <img src="https://img.shields.io/badge/OAuth2-0d1117?style=flat-square" alt="OAuth2"/> <img src="https://img.shields.io/badge/OWASP-0d1117?style=flat-square&logo=owasp&logoColor=39ff14" alt="OWASP"/> <img src="https://img.shields.io/badge/Fernet_encryption-0d1117?style=flat-square" alt="Fernet encryption"/> <img src="https://img.shields.io/badge/SSH_%2F_WinRM-0d1117?style=flat-square" alt="SSH / WinRM"/></td></tr>
 </table>
 
-<p><code>➜ ~ ls ./projects --featured</code></p>
+<h3><code>➜ ~ ls ./projects --featured</code></h3>
 
 | project | what it is | highlights | links |
 |---|---|---|---|
@@ -58,7 +38,7 @@ about: >
 | 🚗 **QuizCars** | Car-knowledge quiz app: brands, models and features | JWT auth · roles & permissions · WebSockets · Angular, Express, MongoDB | [`code`](https://github.com/AbdenourWN/quizCarFront) · [`live`](https://quiz-car-front.vercel.app) |
 | 🌐 **Portfolio** | My personal portfolio: skills, projects and experience in one place | Next.js · deployed on Vercel | [`code`](https://github.com/AbdenourWN/abdennour_portfolio) · [`live`](https://abdennour-boukhris.vercel.app) |
 
-<p><code>➜ ~ git log --stats</code></p>
+<h3><code>➜ ~ git log --stats</code></h3>
 
 <!-- Stats cards: the public github-readme-stats server is paused.
      Deploy your own copy on Vercel, then replace STATS_URL below and uncomment.

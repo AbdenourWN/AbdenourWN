@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <style>
+    text { font-family:'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size:18.5px; white-space:pre; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity:0; } }
+  </style>
+  <rect width="1200" height="675" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="1199" height="674" rx="14" fill="none" stroke="#30363d"/>
+  <path d="M0 14a14 14 0 0 1 14-14h1172a14 14 0 0 1 14 14v30H0z" fill="#161b22"/>
+  <circle cx="26" cy="22" r="6.5" fill="#ff5f57"/><circle cx="48" cy="22" r="6.5" fill="#febc2e"/><circle cx="70" cy="22" r="6.5" fill="#28c840"/>
+  <text x="600" y="27" text-anchor="middle" fill="#7d8590" style="font-size:15px">abdennour@github: ~</text>
+  <text x="40" y="80" xml:space="preserve"><tspan fill="#39ff14" font-weight="700">➜ ~ </tspan><tspan fill="#e6edf3" font-weight="700">cat about.md</tspan></text>
+  <text x="40" y="119" xml:space="preserve"><tspan fill="#39ff14">name:</tspan><tspan fill="#e6edf3">        Abdennour Boukhris</tspan></text>
+  <text x="40" y="148" xml:space="preserve"><tspan fill="#39ff14">role:</tspan><tspan fill="#e6edf3">        Full-Stack Developer</tspan></text>
+  <text x="40" y="177" xml:space="preserve"><tspan fill="#39ff14">bonus:</tspan><tspan fill="#e6edf3">       AI integration (LangGraph, LangChain agents) · security</tspan></text>
+  <text x="40" y="206" xml:space="preserve"><tspan fill="#39ff14">location:</tspan><tspan fill="#e6edf3">    Sousse, Tunisia</tspan></text>
+  <text x="40" y="235" xml:space="preserve"><tspan fill="#39ff14">education:</tspan><tspan fill="#e6edf3">   Engineering Diploma in Computer Science (Software Engineering), ISSAT Sousse, 2026</tspan></text>
+  <text x="40" y="264" xml:space="preserve"><tspan fill="#39ff14">experience:</tspan></text>
+  <text x="40" y="293" xml:space="preserve"><tspan fill="#7d8590">  - </tspan><tspan fill="#39ff14">CTT (2026):</tspan><tspan fill="#e6edf3">        AI &amp; Full-Stack Engineer Intern: built a SecOps platform end to end</tspan></text>
+  <text x="40" y="322" xml:space="preserve"><tspan fill="#7d8590">  - </tspan><tspan fill="#39ff14">DunDill (2023-24):</tspan><tspan fill="#e6edf3"> Software Engineering Intern: e-commerce platform + company website</tspan></text>
+  <text x="40" y="351" xml:space="preserve"><tspan fill="#39ff14">focus:</tspan><tspan fill="#e6edf3">       web apps end to end, from the database to the UI</tspan></text>
+  <text x="40" y="380" xml:space="preserve"><tspan fill="#39ff14">ai_workflow:</tspan><tspan fill="#e6edf3"> Claude, Codex &amp; coding agents, while I own architecture, security and code quality</tspan></text>
+  <text x="40" y="409" xml:space="preserve"><tspan fill="#39ff14">languages:</tspan><tspan fill="#e6edf3">   English (fluent) · Arabic (native) · French (conversational)</tspan></text>
+  <text x="40" y="438" xml:space="preserve"><tspan fill="#39ff14">status:</tspan><tspan fill="#e6edf3">      </tspan><tspan fill="#39ff14">●</tspan><tspan fill="#e6edf3"> open to full-stack, frontend and backend developer roles</tspan></text>
+  <text x="40" y="467" xml:space="preserve"><tspan fill="#39ff14">about:</tspan><tspan fill="#7d8590"> &gt;</tspan></text>
+  <text x="40" y="496" xml:space="preserve"><tspan fill="#c9d1d9">  I&#x27;m a full-stack developer. I build web apps end to end, from the database</tspan></text>
+  <text x="40" y="525" xml:space="preserve"><tspan fill="#c9d1d9">  to the UI, mostly with Next.js, NestJS and FastAPI.</tspan></text>
+  <text x="40" y="554" xml:space="preserve"><tspan fill="#c9d1d9">  I also know how to bring AI into an app. I&#x27;ve built LangGraph and LangChain</tspan></text>
+  <text x="40" y="583" xml:space="preserve"><tspan fill="#c9d1d9">  agents that analyze security incidents and suggest fixes.</tspan></text>
+  <text x="40" y="612" xml:space="preserve"><tspan fill="#c9d1d9">  My end-of-studies project was a security platform, so I write code with</tspan></text>
+  <text x="40" y="641" xml:space="preserve"><tspan fill="#c9d1d9">  security in mind from the start.</tspan></text>
+</svg>
