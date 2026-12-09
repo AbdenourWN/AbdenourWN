@@ -12,9 +12,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=680&lines=%24+full-stack+developer;%24+I+build+web+apps+end+to+end;%24+%2B+AI+agents+with+LangGraph;%24+%2B+security+built+in" alt="full-stack developer, I build web apps end to end, plus AI agents and security" />
 </p>
 
-```bash
-➜ ~ cat about.md
-```
+<p><code>➜ ~ cat about.md</code></p>
 
 ```yaml
 name:        Abdennour Boukhris
@@ -38,9 +36,7 @@ about: >
   security in mind from the start.
 ```
 
-```bash
-➜ ~ ls ./stack
-```
+<p><code>➜ ~ ls ./stack</code></p>
 
 <table>
 <tr><td><code>languages</code></td><td><img src="https://skillicons.dev/icons?i=py,ts,js,java,cs,bash&theme=dark" alt="Python, TypeScript, JavaScript, Java, C#, Bash"/></td></tr>
@@ -53,9 +49,7 @@ about: >
 <tr><td><code>security</code></td><td><img src="https://img.shields.io/badge/JWT-0d1117?style=flat-square&logo=jsonwebtokens&logoColor=39ff14" alt="JWT"/> <img src="https://img.shields.io/badge/RBAC-0d1117?style=flat-square" alt="RBAC"/> <img src="https://img.shields.io/badge/OAuth2-0d1117?style=flat-square" alt="OAuth2"/> <img src="https://img.shields.io/badge/OWASP-0d1117?style=flat-square&logo=owasp&logoColor=39ff14" alt="OWASP"/> <img src="https://img.shields.io/badge/Fernet_encryption-0d1117?style=flat-square" alt="Fernet encryption"/> <img src="https://img.shields.io/badge/SSH_%2F_WinRM-0d1117?style=flat-square" alt="SSH / WinRM"/></td></tr>
 </table>
 
-```bash
-➜ ~ ls ./projects --featured
-```
+<p><code>➜ ~ ls ./projects --featured</code></p>
 
 | project | what it is | highlights | links |
 |---|---|---|---|
@@ -64,9 +58,7 @@ about: >
 | 🚗 **QuizCars** | Car-knowledge quiz app: brands, models and features | JWT auth · roles & permissions · WebSockets · Angular, Express, MongoDB | [`code`](https://github.com/AbdenourWN/quizCarFront) · [`live`](https://quiz-car-front.vercel.app) |
 | 🌐 **Portfolio** | My personal portfolio: skills, projects and experience in one place | Next.js · deployed on Vercel | [`code`](https://github.com/AbdenourWN/abdennour_portfolio) · [`live`](https://abdennour-boukhris.vercel.app) |
 
-```bash
-➜ ~ git log --stats
-```
+<p><code>➜ ~ git log --stats</code></p>
 
 <!-- Stats cards: the public github-readme-stats server is paused.
      Deploy your own copy on Vercel, then replace STATS_URL below and uncomment.
